@@ -1,6 +1,8 @@
-# Proyecto
+# HOME
 
-## resumen
 
 ## autores
-* autor 1
+* Valentina Velasquez Sanchez
+* Melani Alvarez Gonzalez
+* Veronica Restrepo Caicedo
+* Mariana Orozco
