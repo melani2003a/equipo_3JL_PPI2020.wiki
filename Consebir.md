@@ -1,15 +1,31 @@
-# Declaración del problema e identificación de la solución:
+# OAV
+  
+## Diagrama de Espina de Pescado:
 
-### Título del proyecto
-### Diagrama de Espina de Pescado
 
-### Declaración de la situación del problema
-### Identificación de los interesados
-### Visión del Producto
-### Validación con al menos 5 usuarios.
 
-Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
+## Declaración de la situación del problema
+Se conoce que en lo que va del 2020 se han recibido en Medellín 20
+casos de violencia contra el adulto mayor esta cifra preocupa ya que
+durante el 2019 solo se recibieron la mitad de los casos. Los factores
+que influyen a esto muchas veces son la intolerancia que se vive hoy
+en día como sociedad pensando que como ellos ya tienen su edad no
+están en la condición para ayudar y debido a esto comienza a ver no
+solo rechazo de su familia si no de igual manera por los integrantes de
+su círculo social llegando a tomar represiones hacia ellos.
 
-Informe: Declaración del problema e identificación de la solución - Tablero Scrum
+## Identificación de los interesados:
 
-Módulos Responsables:  IR
+## Visión del Producto:
+Es un servicio para adultos mayores que tienen un problema de
+violencia familiar o social se llama OAV (Older Adult Violence) y es
+una plataforma móvil que sirve para denunciar cualquier violencia que
+se le sea impuesta a alguna persona que sea considerada parte de la
+tercera edad y de igual forma cuales son las opciones que le da la 
+gobernación local a diferencia de solo ser un sistema de denuncia,
+nuestro producto le ayudara a tener más conocimiento de sus derecho
+como persona de la tercera edad
+
+## Cibergrafia
+https://www.eltiempo.com/colombia/medellin/adultos-mayores-abandonados-en-medellin-368564
+
