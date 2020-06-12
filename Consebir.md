@@ -5,6 +5,7 @@
 
 
 
+
 ## Declaración de la situación del problema
 Se conoce que en lo que va del 2020 se han recibido en Medellín 20
 casos de violencia contra el adulto mayor esta cifra preocupa ya que
@@ -16,7 +17,7 @@ solo rechazo de su familia si no de igual manera por los integrantes de
 su círculo social llegando a tomar represiones hacia ellos.
 
 ## Identificación de los interesados:
-
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/declaracion.png)
 ## Visión del Producto:
 Es un servicio para adultos mayores que tienen un problema de
 violencia familiar o social se llama OAV (Older Adult Violence) y es
