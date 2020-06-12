@@ -1,10 +1,7 @@
 # OAV
   
 ## Diagrama de Espina de Pescado:
-
-
-
-
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/espinadepescado.png)
 
 ## Declaración de la situación del problema
 Se conoce que en lo que va del 2020 se han recibido en Medellín 20
