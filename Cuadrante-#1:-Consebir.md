@@ -15,9 +15,11 @@ su círculo social llegando a tomar represiones hacia ellos.
 
 ## Identificación de los interesados:
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/declaracion.png)
-##Descripcion de los Interesados:
+
+## Descripcion de los interesados:
 
 ## Visión del Producto:
+## ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Vision.png)
 
 
 ## Cibergrafia
