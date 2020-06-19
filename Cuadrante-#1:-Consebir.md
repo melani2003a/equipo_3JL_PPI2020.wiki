@@ -15,15 +15,10 @@ su círculo social llegando a tomar represiones hacia ellos.
 
 ## Identificación de los interesados:
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/declaracion.png)
+##Descripcion de los Interesados:
+
 ## Visión del Producto:
-Es un servicio para adultos mayores que tienen un problema de
-violencia familiar o social se llama OAV (Older Adult Violence) y es
-una plataforma móvil que sirve para denunciar cualquier violencia que
-se le sea impuesta a alguna persona que sea considerada parte de la
-tercera edad y de igual forma cuales son las opciones que le da la 
-gobernación local a diferencia de solo ser un sistema de denuncia,
-nuestro producto le ayudara a tener más conocimiento de sus derecho
-como persona de la tercera edad
+
 
 ## Cibergrafia
 https://www.eltiempo.com/colombia/medellin/adultos-mayores-abandonados-en-medellin-368564
