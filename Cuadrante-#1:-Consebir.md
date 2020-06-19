@@ -1,7 +1,6 @@
 # OAV
   
 ## Diagrama de Espina de Pescado:
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/espinadepescado.png)
 
 ## Declaración de la situación del problema
 Se conoce que en lo que va del 2020 se han recibido en Medellín 20
@@ -17,6 +16,7 @@ su círculo social llegando a tomar represiones hacia ellos.
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/declaracion.png)
 
 ## Descripcion de los interesados:
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(1).png)
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(1).png)
 
 ## Visión del Producto:
