@@ -17,6 +17,7 @@ su círculo social llegando a tomar represiones hacia ellos.
 
 ## Descripcion de los interesados:
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(1).png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(2).png)
 
 ## Visión del Producto:
 ## ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Vision.png)
