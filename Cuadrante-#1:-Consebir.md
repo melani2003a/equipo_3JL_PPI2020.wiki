@@ -12,6 +12,7 @@ están en la condición para ayudar y debido a esto comienza a ver no
 solo rechazo de su familia si no de igual manera por los integrantes de
 su círculo social llegando a tomar represiones hacia ellos.
 
+
 ## Identificación de los interesados:
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/declaracion.png)
 
@@ -19,7 +20,7 @@ su círculo social llegando a tomar represiones hacia ellos.
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(1).png)
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(2).png)
 
-## Visión del Producto:
+## Tablero visión del Producto:
 ## ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Vision.png)
 
 
