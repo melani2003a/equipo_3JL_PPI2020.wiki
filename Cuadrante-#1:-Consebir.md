@@ -1,16 +1,17 @@
-# OAV
+/# OAV
   
 ## Diagrama de Espina de Pescado:
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19.png)
 ## Declaración de la situación del problema
 Se conoce que en lo que va del 2020 se han recibido en Medellín 20
-casos de violencia contra el adulto mayor esta cifra preocupa ya que
+casos de violencia contra el adulto mayor, esta cifra preocupa ya que
 durante el 2019 solo se recibieron la mitad de los casos. Los factores
-que influyen a esto muchas veces son la intolerancia que se vive hoy
-en día como sociedad pensando que como ellos ya tienen su edad no
-están en la condición para ayudar y debido a esto comienza a ver no
-solo rechazo de su familia si no de igual manera por los integrantes de
-su círculo social llegando a tomar represiones hacia ellos.
+que influyen a que esto ocurra son la intolerancia que se vive hoy
+en día como sociedad pensando que como ya son de avanzada edad no
+están en la condición para ayudar, y debido a esto comienza a haber no
+solo rechazo de su familia si no también por los integrantes de
+su círculo social tomando represiones hacia ellos.
+> Vasquez Borja J.A, "Preocupa situación de abandono de los ancianos en la ciudad"29/05/2020
 
 
 ## Identificación de los interesados:
