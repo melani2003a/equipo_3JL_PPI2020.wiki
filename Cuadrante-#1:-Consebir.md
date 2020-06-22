@@ -1,4 +1,4 @@
-/# OAV
+# OAV
   
 ## Diagrama de Espina de Pescado:
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19.png)
