@@ -22,8 +22,10 @@ su círculo social tomando represiones hacia ellos.
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(2).png)
 
 ## Tablero visión del Producto:
-## ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Vision.png)
+ ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Vision.png)
 
+## Validación Con Usuarios
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/WhatsApp%20Image%202020-07-10%20at%208.12.40%20AM.jpeg)
 
 ## Cibergrafia
 https://www.eltiempo.com/colombia/medellin/adultos-mayores-abandonados-en-medellin-368564
