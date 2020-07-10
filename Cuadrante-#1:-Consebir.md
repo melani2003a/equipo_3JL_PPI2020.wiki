@@ -1,7 +1,7 @@
 # OAV
   
 ## Diagrama de Espina de Pescado:
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Sin%20t%C3%ADtulo.png)
 ## Declaración de la situación del problema
 Se conoce que en lo que va del 2020 se han recibido en Medellín 20
 casos de violencia contra el adulto mayor, esta cifra preocupa ya que
