@@ -26,6 +26,7 @@ su círculo social tomando represiones hacia ellos.
 
 ## Validación Con Usuarios
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/WhatsApp%20Image%202020-07-10%20at%208.12.40%20AM.jpeg)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/WhatsApp%20Image%202020-07-10%20at%2011.09.49%20AM.jpeg)
 
 ## Cibergrafia
 https://www.eltiempo.com/colombia/medellin/adultos-mayores-abandonados-en-medellin-368564
