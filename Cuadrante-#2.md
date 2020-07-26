@@ -54,4 +54,17 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 * Ver datos
 </td>
 </tr>
+<tr>
+<td> Como usuario nuevo en la plataforma al tener poco conocimiento sobre dispositivos móviles quiero poder ver un instructivo de cómo utilizarla para poder hacer buen uso de ella y sus beneficios </td>
+<td>
+* Ingrese a la aplicación 
+
+* Cree una cuenta (si no la tiene) o ingrese a su cuenta
+* Ya creada la cuenta o al ingresar, esta te va a mostrar varias opciones
+* En una de esas opciones hay un breve video y pasos de cómo usar esta página 
+* Darle clic en esta y reproducir el video o leer y seguir los pasos que esta te da
+</td>
+</tr>
+
+
 
