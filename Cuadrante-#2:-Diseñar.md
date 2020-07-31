@@ -61,7 +61,7 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 
 * Cree una cuenta (si no la tiene) o ingrese a su cuenta
 * Ya teniendo el ingreso en la aplicación, esta te va a mostrar la opcción de ver instructivo
-* Se abrirá la pagina de un vídeo 
+* Se abrirá la pagina del  vídeo 
 * Reproducir el vídeo y seguir los consejos que este te va a brindar
 </td>
 </tr>
