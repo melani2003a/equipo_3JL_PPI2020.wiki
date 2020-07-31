@@ -27,8 +27,8 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 * Verificar si efectivamente el usuario es un administrador
 
 * Verificar cuantos reportes de denuncia hay
-* Establecer la solución que se le puede dar a cada denuncia
-* 
+* Establecer la solución que se le puede dar a cada denuncia según sea la situación
+* Notificar la solución dada al denunciador
 * 
 </td>
 </tr>
@@ -46,12 +46,12 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 <tr>
 <td>Como usuario de la plataforma quiero poder ver una actualización de los datos para poder estar al tanto de todas las novedades</td>
 <td>
-* Ingresar a tu cuenta 
+* Ingresa a tu cuenta 
 
-* Ingresar a datos disponibles
-* Darle clic a la campana de notificaciones, allí te aparecerán todas las actualizaciones que tienes sin revisar
-* Darle clic a la actualización que te interesa
-* Ver datos
+* Ingresar a  las actualizaciones disponibles
+* Darle clic a la campana  para recibir la notificación cuando se hagan las actualizaciones
+* Darle clic a la actualización que quieres descargar
+* Revisar infromación actualizada
 </td>
 </tr>
 <tr>
@@ -60,9 +60,9 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 * Ingrese a la aplicación 
 
 * Cree una cuenta (si no la tiene) o ingrese a su cuenta
-* Ya creada la cuenta o al ingresar, esta te va a mostrar varias opciones
-* En una de esas opciones hay un breve video y pasos de cómo usar esta página 
-* Darle clic en esta y reproducir el video o leer y seguir los pasos que esta te da
+* Ya teniendo el ingreso en la aplicación, esta te va a mostrar la opcción de ver instructivo
+* Se abrirá la pagina de un vídeo 
+* Reproducir el vídeo y seguir los consejos que este te va a brindar
 </td>
 </tr>
 
