@@ -67,7 +67,7 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 </tr>
 </table>
 
-
+# Realizar Cuadro de objetos aplicando metodología OOUX
 
 
 
