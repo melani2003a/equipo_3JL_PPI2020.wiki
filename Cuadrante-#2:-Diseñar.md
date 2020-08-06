@@ -65,6 +65,11 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 * Reproducir el vídeo y seguir los consejos que este te va a brindar
 </td>
 </tr>
+</table>
+
+
+
+
 
 
 
