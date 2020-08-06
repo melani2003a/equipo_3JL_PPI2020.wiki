@@ -67,8 +67,8 @@ quiero registrarme en ella para poder hacer uso de sus funcionalidades</td>
 </tr>
 </table>
 
-# Realizar Cuadro de objetos aplicando metodología OOUX
-
+# REALIZAR CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/holif.png)
 
 
 
