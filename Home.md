@@ -11,7 +11,7 @@ humanos e incluye el maltrato físico, sexual, psicológico o emocional; la viol
 económicas o materiales; el abandono; la negligencia; y el menoscabo grave de dignidad y la falta de respeto.
 
 ## AUTORES
-* Valentina Velasquez Sanchez
+* Yulieth Gutierrez Osorio
 * Melani Alvarez Gonzalez
 * Veronica Restrepo Caicedo
 * Mariana Orozco
