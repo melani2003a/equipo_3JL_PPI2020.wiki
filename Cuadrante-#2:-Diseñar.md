@@ -72,6 +72,8 @@ permitirá el ingreso a las funcionalidades de la aplicación
 # REALIZAR CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/holif.png)
 
+# FLUJO DE TAREAS
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-07-28%20(3).png)
 
 
 
