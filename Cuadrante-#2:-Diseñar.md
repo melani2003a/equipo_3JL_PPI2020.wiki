@@ -1,3 +1,5 @@
+# PROTOTIPO DE BAJA FIDELIDAD
+[PROTOTIPO](https://marvelapp.com/prototype/77h8336)
 # HISTORIAS DE USUARIO Y CRITERIOS DE ACEPTACIÓN
 <table>
 <tr>
@@ -64,8 +66,7 @@ permitirá el ingreso a las funcionalidades de la aplicación
 # MAPA DE HISTORIAS DE USUARIO
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/mapa%20de%20usuarios.png)
 
-# PROTOTIPO DE BAJA FIDELIDAD
-[PROTOTIPO](https://marvelapp.com/prototype/77h8336)
+
 
 
 # REALIZAR CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
