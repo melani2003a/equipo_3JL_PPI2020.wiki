@@ -1,5 +1,9 @@
 # PROTOTIPO DE BAJA FIDELIDAD
-[PROTOTIPO](https://marvelapp.com/prototype/77h8336)
+[PROTOTIPO. 1](https://marvelapp.com/prototype/77h8336)
+
+# PROTOTIPO DE ALTA FIDELIDAD
+[PROTOTIPO. 2](https://marvelapp.com/prototype/efed2ab)
+
 # HISTORIAS DE USUARIO Y CRITERIOS DE ACEPTACIÓN
 <table>
 <tr>
@@ -67,7 +71,10 @@ permitirá el ingreso a las funcionalidades de la aplicación
 <tr>
 <td>Como adulto mayor quiero saber cuales son las leyes que me acogen para defenderme ante un acto de violación de mis derechos de forma legal</td>
 <td>
-* 
+* Ingresa a tu cuenta como adulto mayor
+
+* Dirigirse al menu despegable a la opción leyes
+* Leer la información que hay allí sobre la leyes que te protegen
 </td>
 </table>
 
@@ -78,10 +85,15 @@ permitirá el ingreso a las funcionalidades de la aplicación
 
 
 # REALIZAR CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/holif.png)
+
 
 # FLUJO DE TAREAS
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-07-28%20(3).png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/1.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/3.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/4.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/5.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/6.png)
 
 
 
