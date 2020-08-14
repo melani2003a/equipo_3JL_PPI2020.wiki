@@ -20,12 +20,14 @@ permitirá el ingreso a las funcionalidades de la aplicación
  </td>
 </tr>
 <tr>
-<td>Como usuario administrador de la plataforma quiero ver cuantos reportes hay para darles una solución rápida y efectiva</td>
+<td>Como familiar o amigo quisiera tener un enlace directo con una entidad para denunciar cualquier acto de violencia contra el adulto mayor</td>
 <td>
-*Verificar si efectivamente el usuario ingresado es un administrador
+*Ingresar a tu cuenta como familiar o amigo
 
-* Verificar cuantos reportes de denuncia hay
-* Establecer la solución que se le pude dar a cada denuncia
+* Dirigirse al menú despegable a la opción denuncia
+* Leer la información que hay allí para verificar si la situación en la que esta el adulto mayor si se considera como violencia
+* Dirigirse a la opción que hay para enviar un mensaje
+* Hacer buen uso de este medio para la denuncia
 </td>
 </tr>
 <tr>
@@ -40,27 +42,33 @@ permitirá el ingreso a las funcionalidades de la aplicación
 </td>
 </tr>
 <tr>
-<td>Como usuario de la plataforma quiero poder ver una actualización de los datos para poder estar al tanto de todas las novedades</td>
+<td>Como adulto mayor quiero tener conocimiento de mis derechos como integrante de la sociedad</td>
 <td>
 * Ingresa a tu cuenta 
 
-* Ingresar a  las actualizaciones disponibles
-* Darle clic a la campana  para recibir la notificación cuando se hagan las actualizaciones
-* Darle clic a la actualización que quieres descargar
-* Revisar infromación actualizada
+* Ingresar al menú despegable
+* Darle clic a la opción derechos 
+* Revisar información sobre los derechos que tienes como adulto mayor
 </td>
 </tr>
 <tr>
 <td> Como usuario nuevo en la plataforma al tener poco conocimiento sobre dispositivos móviles quiero poder ver un instructivo de cómo utilizarla para poder hacer buen uso de ella y sus beneficios </td>
 <td>
-* Ingrese a la aplicación 
+* Abra la aplicación
 
-* ingrese a la opcción ver instructivo
+* ingrese a la opción ver instructivo
 * Se abrirá la pagina del  vídeo 
 * Reproducir el vídeo y seguir los consejos que este te va a brindar
-*Continuar con la utilización de la aplicación según el video
+* Continuar con la utilización de la aplicación según el video
+* Ingresar a la aplicación siguiendo los pasos del instructivo
 </td>
 </tr>
+
+<tr>
+<td>Como adulto mayor quiero saber cuales son las leyes que me acogen para defenderme ante un acto de violación de mis derechos de forma legal</td>
+<td>
+* 
+</td>
 </table>
 
 # MAPA DE HISTORIAS DE USUARIO
