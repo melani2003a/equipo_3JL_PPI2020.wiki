@@ -95,5 +95,25 @@ permitirá el ingreso a las funcionalidades de la aplicación
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/5.png)
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/6.png)
 
+# VALIDACION DE USUARIOS
+
+<table>
+<tr>
+<td>NOMBRE</td>
+<td>CARGO</td>
+<td>FIRMA</td>
+<td>Es clara la forma como el prototipo soluciona el problema</td>
+<td>¿Que sugerencias tiene?¿Es facil de usarla?</td>
+</tr>
+<tr>
+<td> Patrcia Noreña Rodas</td>
+<td> Auxiliar Administrativa </td>
+<td></td>
+<td> si </td>
+<td>Al perfeccionar la PWA, diferirla a las redes sociales y compartirla con los amigos, de los amigos con una información clara para tener una mayor aceptación</td>
+
+</tr>
+</table>
+
 
 
