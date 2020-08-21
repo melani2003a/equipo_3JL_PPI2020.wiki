@@ -108,7 +108,7 @@ permitirá el ingreso a las funcionalidades de la aplicación
 <tr>
 <td> Patrcia Noreña Rodas</td>
 <td> Auxiliar Administrativa </td>
-<td></td>
+<td>  </td>
 <td> si </td>
 <td>Al perfeccionar la PWA, diferirla a las redes sociales y compartirla con los amigos, de los amigos con una información clara para tener una mayor aceptación</td>
 
