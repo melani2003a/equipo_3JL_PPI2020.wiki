@@ -122,6 +122,15 @@ permitirá el ingreso a las funcionalidades de la aplicación
 <td> Es clara, para la visulaizaion y comprension del lector </td>
 <td> Es facil de usar, pero deberian de usar terminos menos tecnicos ya que algunos adultos mayores no lo comprenden </td>
 </tr>
+<tr>
+<td> Juan Vicente Valencia </td>
+<td> Lider programa Adulto Mayor de la gobernacion de antioquia y docente del tecnologico de antioquia </td>
+<td> Si, 
+1. Se enfoca en la población del adulto mayor </td>
+<td>Que en el prototipo sea claro cual es el final de la ruta de denuncia</td>
+
+
+</tr>
 </table>
 
 
