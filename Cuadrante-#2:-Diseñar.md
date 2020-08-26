@@ -101,17 +101,26 @@ permitirá el ingreso a las funcionalidades de la aplicación
 <tr>
 <td>NOMBRE</td>
 <td>CARGO</td>
-<td>FIRMA</td>
 <td>Es clara la forma como el prototipo soluciona el problema</td>
 <td>¿Que sugerencias tiene?¿Es facil de usarla?</td>
 </tr>
 <tr>
 <td> Patrcia Noreña Rodas</td>
 <td> Auxiliar Administrativa </td>
-<td>  </td>
 <td> si </td>
 <td>Al perfeccionar la PWA, diferirla a las redes sociales y compartirla con los amigos, de los amigos con una información clara para tener una mayor aceptación</td>
-
+</tr>
+<tr>
+<td> Liliana Maria Alvarez</td>
+<td> Tapicera </td>
+<td> Si </td>
+<td> Mas claridad en la forma de colocar la denunica, señalando donde doy click para formular la denuncia. Traducir el nombre al español</td>
+</tr>
+<tr>
+<td> Alexandra Caicedo Agudelo </td>
+<td> Auxiliar Asistencial Adulto Mayor </td>
+<td> Es clara, para la visulaizaion y comprension del lector </td>
+<td> Es facil de usar, pero deberian de usar terminos menos tecnicos ya que algunos adultos mayores no lo comprenden </td>
 </tr>
 </table>
 
