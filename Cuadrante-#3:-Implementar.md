@@ -1,7 +1,7 @@
 # DISEÑO MODELO ENTIDAD-RELACION
 ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/modelo.png)
 # MODELO RELACIONAL
-
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/ddffd.png)
 # INVENTARIO DE SERVICIOS
 <table>
 <tr>
