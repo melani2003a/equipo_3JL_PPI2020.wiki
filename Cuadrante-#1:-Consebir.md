@@ -1,7 +1,7 @@
 # OAV
   
 ## Diagrama de Espina de Pescado:
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Sin%20t%C3%ADtulo.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/espinadepescado.png)
 ## Declaración de la situación del problema
 Se conoce que en lo que va del 2020 se han recibido en Medellín 20
 casos de violencia contra el adulto mayor, esta cifra preocupa ya que
@@ -15,18 +15,18 @@ su círculo social tomando represiones hacia ellos.
 
 
 ## Identificación de los interesados:
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/declaracion.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/declaracion.png)
 
 ## Descripcion de los interesados:
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(1).png)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2020-06-19%20(2).png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/2020-06-19%20(1).png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/2020-06-19%20(2).png)
 
 ## Tablero visión del Producto:
- ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/Vision.png)
+ ![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/Vision.png)
 
 ## Validación Con Usuarios
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/WhatsApp%20Image%202020-07-10%20at%208.12.40%20AM.jpeg)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/WhatsApp%20Image%202020-07-10%20at%2011.09.49%20AM.jpeg)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/WhatsApp%20Image%202020-07-10%20at%208.12.40%20AM.jpeg)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/WhatsApp%20Image%202020-07-10%20at%2011.09.49%20AM.jpeg)
 
 ## Cibergrafia
 https://www.eltiempo.com/colombia/medellin/adultos-mayores-abandonados-en-medellin-368564
