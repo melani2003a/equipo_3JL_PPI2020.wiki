@@ -79,21 +79,21 @@ permitirá el ingreso a las funcionalidades de la aplicación
 </table>
 
 # MAPA DE HISTORIAS DE USUARIO
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/mapa%20de%20usuarios.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/mapa%20de%20usuarios.png)
 
 
 
 
 # REALIZAR CUADRO DE OBJETOS APLICANDO METODOLOGÍA OOUX
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/516.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/516.png)
 
 # FLUJO DE TAREAS
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/1.png)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/2.png)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/3.png)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/4.png)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/5.png)
-![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/6.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/1.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/2.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/3.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/4.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/5.png)
+![](https://github.com/melani2003a/equipo_3JL_PPI2020/blob/master/imagenes/6.png)
 
 # VALIDACION DE USUARIOS
 
